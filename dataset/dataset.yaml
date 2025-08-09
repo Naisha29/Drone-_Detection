@@ -1,0 +1,11 @@
+
+train: data/images/train
+val: data/images/valid
+
+nc: 2
+
+names : ['drone', 'no drone']
+ 
+
+#roboflow:
+  #url: https://universe.roboflow.com/roboflow-gw7yv/vehicles-openimages/dataset/1

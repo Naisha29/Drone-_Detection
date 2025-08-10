@@ -164,8 +164,8 @@ with tab_upload:
         if len(detection_confidences) > 0:
             plot_upload_graphs(detection_confidences, x_centers, y_centers, frame_numbers)
 
-# ---------------------- TAB 2: LIVE CAMERA ---------------------- #
-# ---------------------- TAB 2: LIVE CAMERA ---------------------- #
+
+    # ---------------------- TAB 2: LIVE CAMERA ---------------------- #
 with tab_live:
     if "live_running" not in st.session_state:
         st.session_state.live_running = False
@@ -207,4 +207,3 @@ with tab_live:
         plot_live_graphs(detection_frames, frame_count)
 
 
-        
